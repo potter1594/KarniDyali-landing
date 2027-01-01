@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --brand-orange: #BF360C;
+    --brand-orange-dark: #8E2E00;
+    --brand-green: #1B5E20;
+    --bg-cream: #FFFFFBF0;
+  }
+  body {
+    margin: 0;
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty { text-wrap: pretty; }
+}
+
+@media (max-width: 640px) {
+  html {
+    /* prevent zoom on input focus (iOS Safari) */
+    touch-action: manipulation;
+  }
+}
